@@ -1,7 +1,7 @@
 I'd like to set some standards for development so that I don't have to be like Michael and make comments on every PR. 
 
-PEP8 is good please read and follow it: http://legacy.python.org/dev/peps/pep-0008/
-PEP257 another good one http://legacy.python.org/dev/peps/pep-0257/
+- PEP8 is good please read and follow it: http://legacy.python.org/dev/peps/pep-0008/
+- PEP257 another good one http://legacy.python.org/dev/peps/pep-0257/
 
 I'm not perfect at following it but the closer we get the better our lives will be.
 
