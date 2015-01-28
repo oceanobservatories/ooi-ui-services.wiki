@@ -28,7 +28,7 @@
 
 Returns the list of all Watches in the database or returns 204 if there are no watches in the system. The response is a list under the key `watches`.
 
-```
+```json
 {
   "watches": [
     {
@@ -63,7 +63,7 @@ Creates a new Watch. The form data fields are completely ignored. A new post is
 created **if and only if there is not already an open watch**. Users can not
 and should not have two open watches at the same time.
 
-```
+```json
 {
   "end_time": null,
   "id": 1,
@@ -186,7 +186,7 @@ Necessary fields:
 Optional Fields:
  - `event_type.type_name` OR `event_type.id`
 
-```
+```json
 {
   "event_comment": "Shutdown the CTDBP on the inshore surface mooring.",
   "event_time": "2015-01-28T17:57:35.699145",
