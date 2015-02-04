@@ -1,12 +1,3 @@
-## Status
-### Status UI
-
-* getArray
-* getPlatform
-* getPlatformsAtArray
-* getInstrument
-* getInstrumentsAtPlatform
-
 ## Operator Logs
 
 ### Watches
