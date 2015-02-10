@@ -42,14 +42,14 @@ Returns a single user by id.
 ```json
 {
   "active": true, 
-  "email": "mcampbell@asascience.com", 
+  "email": "email@email", 
   "first_name": null, 
-  "id": 2, 
+  "id": 1, 
   "last_name": null, 
   "organization_id": null, 
   "phone_alternate": null, 
   "phone_primary": null, 
-  "role": "Awesome", 
+  "role": "Administrator", 
   "scopes": [
     "user_admin"
   ], 
@@ -57,3 +57,7 @@ Returns a single user by id.
   "user_name": "admin"
 }
 ```
+
+## POST /user
+
+## PUT /user/<int:id>
