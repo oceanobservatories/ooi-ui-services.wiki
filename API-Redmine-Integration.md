@@ -9,7 +9,7 @@ Example:
 ```project``` - ****REQUIRED**** - Specify the name of the Redmine project of interest
 
 # Get specific issue
-#### GET /redmine/ticket/id
+#### GET /redmine/ticket/id/
 Get all the available information about a specific issue   
 
 Example:
@@ -17,6 +17,16 @@ Example:
 ```GET /redmine/ticket/id/?id=2290```
 #### Arguments
 ```id``` - ****REQUIRED**** - Specify the issue id of the Redmine issue of interest
+
+# Get Users
+#### GET /redmine/users/
+Get all the users associated with a specified project
+
+Example:
+
+```GET /redmine/users/?project=ooinet-user-interface-development```
+#### Arguments
+```project``` - ****REQUIRED**** - Specify the name of the Redmine project of interest
 
 # Create new issue
 #### POST /redmine/ticket/
