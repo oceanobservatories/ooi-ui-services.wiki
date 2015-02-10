@@ -6,7 +6,7 @@
 
 Returns a list of all users.
 
-`curl -i --user admin:<pw> -X PUT http://localhost:4000/user`
+`curl -i --user admin:<pw> -X GET http://localhost:4000/user`
 
 ```json
 {
@@ -37,7 +37,7 @@ Returns a list of all users.
 
 Returns a single user by id.
 
-`curl -i --user admin:<pw> -X PUT http://localhost:4000/user/1`
+`curl -i --user admin:<pw> -X GET http://localhost:4000/user/1`
 
 ```json
 {
