@@ -1,3 +1,7 @@
+To use any of the Redmine endpoints the following conditions must be met:
+* "redmine" scope required
+* login required
+
 # Get All Issues
 #### GET /redmine/ticket/
 Get all the available information about all of the issues in a given Redmine project   
@@ -33,7 +37,7 @@ Example:
 Create a new Redmine issue
 
 #### Arguments
-```project``` - ****REQUIRED**** - Specify the project that the issue belongs to    
+```project_id``` - ****REQUIRED**** - Specify the project that the issue belongs to    
 
 ```subject``` - ****REQUIRED**** - Specify the subject of the issue
 
