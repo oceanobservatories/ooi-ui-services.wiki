@@ -28,6 +28,7 @@
         }
     ]
 }
+
 ```
 
 /search/platform_deployments/display_name/:id
@@ -35,6 +36,7 @@
 - Platform display name, partial search or full.
 
 ``` JSON Response
+
 {
     "search_results": [
         {
@@ -54,6 +56,7 @@
         }
      ]
   }
+
 ```
 
 /search/organization/organization_name/:id
@@ -61,6 +64,7 @@
 - Organization name
 
 ```JSON response
+
 {
     "search_results": [
         {
@@ -69,4 +73,5 @@
         }
     ]
 }
+
 ```
