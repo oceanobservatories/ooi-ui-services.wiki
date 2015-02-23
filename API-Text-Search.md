@@ -10,8 +10,7 @@
 <li>User id (user_name)</li>
 </ul>
 
-<pre><code class="JSON response">    
-{
+<pre><code class="JSON response">    {
     &quot;search_results&quot;: [
         {
             &quot;active&quot;: true, 
@@ -34,7 +33,7 @@
 }
 </code></pre>
 
-<p>/search/platform_deployments/display_name/:id</p>
+<p>/search/platform_deployments/:id</p>
 
 <ul>
 <li>Platform display name, partial search or full.</li>
@@ -61,7 +60,7 @@
   }
 </code></pre>
 
-<p>/search/organization/organization_name/:id</p>
+<p>/search/organization/:id</p>
 
 <ul>
 <li>Organization name</li>
