@@ -10,7 +10,8 @@
 <li>User id (user_name)</li>
 </ul>
 
-<pre><code class="JSON response">    {
+<pre><code class="JSON response">    
+{
     &quot;search_results&quot;: [
         {
             &quot;active&quot;: true, 
