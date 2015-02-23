@@ -1,77 +1,63 @@
-<h2>Text Search API</h2>
 
-<h3>Currently Supported</h3>
+Text Search API
+In Development
 
-<p>/search/users/:id</p>
+/search/users/:id
 
-<ul>
-<li>User Name (First and Last)</li>
-<li>User Email</li>
-<li>User id (user_name)</li>
-</ul>
-
-<pre><code class="JSON response">    {
-    &quot;search_results&quot;: [
+User Name (First and Last)
+User Email
+User id (user_name)
+    {
+    "search_results": [
         {
-            &quot;active&quot;: true, 
-            &quot;email&quot;: &quot;FirstLast@somedomain.com&quot;, 
-            &quot;first_name&quot;: &quot;First&quot;, 
-            &quot;id&quot;: 1, 
-            &quot;last_name&quot;: null, 
-            &quot;organization&quot;: &quot;ASA&quot;, 
-            &quot;organization_id&quot;: 1, 
-            &quot;phone_alternate&quot;: null, 
-            &quot;phone_primary&quot;: null, 
-            &quot;role&quot;: null, 
-            &quot;scopes&quot;: [
-                &quot;user_admin&quot;
+            "active": true, 
+            "email": "FirstLast@somedomain.com", 
+            "first_name": "First", 
+            "id": 1, 
+            "last_name": null, 
+            "organization": "ASA", 
+            "organization_id": 1, 
+            "phone_alternate": null, 
+            "phone_primary": null, 
+            "role": null, 
+            "scopes": [
+                "user_admin"
             ], 
-            &quot;user_id&quot;: &quot;admin&quot;, 
-            &quot;user_name&quot;: &quot;admin&quot;
+            "user_id": "admin", 
+            "user_name": "admin"
         }
     ]
 }
-</code></pre>
+/search/platform_deployments/:id
 
-<p>/search/platform_deployments/:id</p>
-
-<ul>
-<li>Platform display name, partial search or full.</li>
-</ul>
-
-<pre><code class="JSON Response">{
-    &quot;search_results&quot;: [
+Platform display name, partial search or full.
+{
+    "search_results": [
         {
-            &quot;array_id&quot;: 1, 
-            &quot;display_name&quot;: &quot;Coastal Endurance OR Offshore Hybrid Profiler Mooring - Profiler&quot;, 
-            &quot;end_date&quot;: null, 
-            &quot;geo_location&quot;: {
-                &quot;coordinates&quot;: [
+            "array_id": 1, 
+            "display_name": "Coastal Endurance OR Offshore Hybrid Profiler Mooring - Profiler", 
+            "end_date": null, 
+            "geo_location": {
+                "coordinates": [
                     -124.95, 
                     44.37
                 ], 
-                &quot;type&quot;: &quot;Point&quot;
+                "type": "Point"
             }, 
-            &quot;id&quot;: 24, 
-            &quot;reference_designator&quot;: &quot;CE04OSHY-DP01B&quot;, 
-            &quot;start_date&quot;: null
+            "id": 24, 
+            "reference_designator": "CE04OSHY-DP01B", 
+            "start_date": null
         }
      ]
   }
-</code></pre>
+/search/organization/:id
 
-<p>/search/organization/:id</p>
-
-<ul>
-<li>Organization name</li>
-</ul>
-
-<pre><code class="JSON response">{
-    &quot;search_results&quot;: [
+Organization name
+{
+    "search_results": [
         {
-            &quot;id&quot;: 1, 
-            &quot;organization_name&quot;: &quot;ASA&quot;
+            "id": 1, 
+            "organization_name": "ASA"
         }
     ]
 }
-</code></pre>
